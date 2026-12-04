@@ -19,16 +19,16 @@ Description: Two-column Unity-style dock for the COSMIC desktop
  in ~/.config/quai/config.toml, switches COSMIC's own dock off.
 
 Package: readers-books
-Version: 1.21.0
+Version: 1.22.0
 Architecture: all
 Maintainer: funkypitt <pierregallaz@gmail.com>
 Depends: python3 (>= 3.8), python3-pyqt5, python3-requests
 Recommends: python3-venv, tesseract-ocr, tesseract-ocr-fra, tesseract-ocr-deu, tesseract-ocr-spa, tesseract-ocr-por, tesseract-ocr-rus
-Filename: pool/main/r/readers-books/readers-books_1.21.0_all.deb
-Size: 596612
-MD5sum: 7f2245c83e3dea019c76c2c1bd217d7a
-SHA1: 93266fec5adb4a72f1696a2211b31ac4367d767d
-SHA256: 00f9960f8512913275b3d7003280ee550d96698e9230e7f1114b6a7fc9848b59
+Filename: pool/main/r/readers-books/readers-books_1.22.0_all.deb
+Size: 598264
+MD5sum: f9f695c4208ae9ec7770bffbb1e65e08
+SHA1: 93308ccbca64d34efb65ce06032ca42f28bd607f
+SHA256: fb3f561faeea8b1cd6a6e105cb82cf43ca4537c9be7b08b1eedee57d3c027a9f
 Section: text
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-books-desktop
