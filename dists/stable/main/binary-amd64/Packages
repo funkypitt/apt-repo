@@ -196,16 +196,16 @@ Description: A writing room for a post, with an assistant beside it
  (experimental). Black on white or white on black, amber filter.
 
 Package: readers-writer
-Version: 0.25.0
+Version: 0.25.1
 Architecture: all
 Maintainer: funkypitt <pierregallaz@gmail.com>
 Depends: python3 (>= 3.8), python3-pyqt5, python3-requests, python3-markdown, libqt5svg5, libenchant-2-2
 Recommends: python3-matplotlib, python3-keyring, python3-pyqt5.qtwebengine, python3-docx, hunspell-fr, hunspell-en-us, default-jre-headless, poppler-utils
-Filename: pool/main/r/readers-writer/readers-writer_0.25.0_all.deb
-Size: 1080840
-MD5sum: c93b8212fcbc65499a97ed3f59e3141c
-SHA1: 133e5999a5ecf1e75e364d31c7ae5e6cbd66a9fe
-SHA256: fc1a7be98132b604bea3110e34e3f4c7735ea27611d1c755b786169dd5eee7e4
+Filename: pool/main/r/readers-writer/readers-writer_0.25.1_all.deb
+Size: 1080930
+MD5sum: 19d586f83003a09a67b362ac4a51c52c
+SHA1: 92ddc03509d0c3f3d84a90997bfa5e7696389061
+SHA256: dccf67daff7e925147b4a31c26780095b5e4c6a11c1156f33639871930877a2b
 Section: editors
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-writer
