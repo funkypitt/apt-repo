@@ -25,10 +25,10 @@ Maintainer: funkypitt <pierregallaz@gmail.com>
 Depends: python3 (>= 3.8), python3-pyqt5, python3-requests
 Recommends: python3-venv, tesseract-ocr, tesseract-ocr-fra, tesseract-ocr-deu, tesseract-ocr-spa, tesseract-ocr-por, tesseract-ocr-rus
 Filename: pool/main/r/readers-books/readers-books_1.22.0_all.deb
-Size: 598264
-MD5sum: f9f695c4208ae9ec7770bffbb1e65e08
-SHA1: 93308ccbca64d34efb65ce06032ca42f28bd607f
-SHA256: fb3f561faeea8b1cd6a6e105cb82cf43ca4537c9be7b08b1eedee57d3c027a9f
+Size: 597086
+MD5sum: 9f6db1d7e5ef6845b3420d52b3c73bc0
+SHA1: 33f71901475c20912024ebe3e57801f0e28b3781
+SHA256: 62e3a82d9813dc5c8d400cbd2d3d928cc22086b1f06d67e2e633118866282fc7
 Section: text
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-books-desktop
