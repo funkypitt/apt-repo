@@ -105,17 +105,17 @@ Description: Black-and-white, text-only podcast player
  they are installed; the text is read against the sound.
 
 Package: readers-scanner
-Version: 1.3.0
+Version: 1.4.0
 Architecture: all
 Maintainer: funkypitt <pierregallaz@gmail.com>
 Depends: python3 (>= 3.8), python3-pyqt5, python3-requests, python3-pil, python3-numpy, python3-zeroconf, tesseract-ocr, poppler-utils
 Recommends: ipp-usb, tesseract-ocr-osd, sane-utils
 Suggests: naps2
-Filename: pool/main/r/readers-scanner/readers-scanner_1.3.0_all.deb
-Size: 372754
-MD5sum: 00381bc4562f18c4338d2b01f62026c4
-SHA1: cbe2136e3e6342f70a80bfb7a0b2d354fb49d11a
-SHA256: 93ecb6231aea46f794075201971a63220740934fceaa94e14798a950f1a60fa0
+Filename: pool/main/r/readers-scanner/readers-scanner_1.4.0_all.deb
+Size: 375034
+MD5sum: 146f46ac2313680192a54d8f48092312
+SHA1: 6921f9700f97e0f5a3c26e48b38f076b44370ef3
+SHA256: 42df1b87371fef43b673da01805f3c60081414062d183208c2eecacd0c629688
 Section: graphics
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-scanner-desktop
