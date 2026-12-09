@@ -23,16 +23,16 @@ Description: Black-and-white e-book reader: a shelf, and pages cut at whole line
  about 2 GB downloaded). The desktop twin of the Reader's Books Android app.
 
 Package: readers-calendar
-Version: 1.20.0
+Version: 1.21.0
 Architecture: all
 Maintainer: funkypitt <pierregallaz@gmail.com>
 Depends: python3 (>= 3.8), python3-pyqt5, python3-requests, python3-dateutil
-Recommends: fonts-roboto
-Filename: pool/main/r/readers-calendar/readers-calendar_1.20.0_all.deb
-Size: 348750
-MD5sum: 7c472759c7b741a36fcdf506a4d86791
-SHA1: 58e978789ca2416d2e8c2eaf7d926ad66f1bb393
-SHA256: 3d69361559b14db8dca13564af824afa5de516ffd127384b36fb6b8ea38a4775
+Recommends: fonts-roboto, python3-pyqt5.qtmultimedia
+Filename: pool/main/r/readers-calendar/readers-calendar_1.21.0_all.deb
+Size: 369810
+MD5sum: 97b793d97d9191e6585a79b7297f58a0
+SHA1: 49bd526f39c6c9743a00d0b7315089f9c6446019
+SHA256: 1608ac5ecb674beee5f474a4586eee620e30ec04173e784857097db0bda8abb5
 Section: utils
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-calendar-desktop
