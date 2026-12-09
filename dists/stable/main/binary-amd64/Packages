@@ -171,31 +171,6 @@ Description: Cut a video or a recording by highlighting its text
  The transcription needs faster-whisper (pip install faster-whisper).
 
 Package: readers-writer
-Version: 0.25.2
-Architecture: all
-Maintainer: funkypitt <pierregallaz@gmail.com>
-Depends: python3 (>= 3.8), python3-pyqt5, python3-requests, python3-markdown, libqt5svg5, libenchant-2-2
-Recommends: python3-matplotlib, python3-keyring, python3-pyqt5.qtwebengine, python3-docx, hunspell-fr, hunspell-en-us, default-jre-headless, poppler-utils
-Filename: pool/main/r/readers-writer/readers-writer_0.25.2_all.deb
-Size: 1081076
-MD5sum: e46a4f9c2bed73924a05c2d0cd9c7588
-SHA1: 25cc45d5cab7809f112898cc640252e43141ca6b
-SHA256: 22624c3e5981833f705772310043e91bc424e8f3d2397869de3edf7a8f5f57a5
-Section: editors
-Priority: optional
-Homepage: https://github.com/funkypitt/readers-writer
-Description: A writing room for a post, with an assistant beside it
- The post on the left (Markdown in Substack's manner, words and characters
- against a recommended length), the assistant on the right: Claude through
- the Claude Code command on your own plan, acting on the selection or the
- whole post (question, fact-check, rephrase, references, summary, critique,
- chart), every answer insertable — or a model on this computer through
- Ollama (hybrid, Claude only, local only; the app picks a model for the
- machine), LanguageTool grammar as you type. Posts synced over WebDAV (kDrive,
- Nextcloud...). Copy as HTML for Google Docs or Substack; Substack draft
- (experimental). Black on white or white on black, amber filter.
-
-Package: readers-writer
 Version: 0.28.0
 Architecture: all
 Maintainer: funkypitt <pierregallaz@gmail.com>
@@ -206,6 +181,31 @@ Size: 1309244
 MD5sum: 2d14934f4109eae23496eb95f62df463
 SHA1: b8f4fe4e4869ae9dc72353a9c1de5e78d33fc4a2
 SHA256: 527e7d2556fbebb85b31973e6c89f1f01ec3295dcd676eadd67ac4337e2794dd
+Section: editors
+Priority: optional
+Homepage: https://github.com/funkypitt/readers-writer
+Description: A writing room for a post, with an assistant beside it
+ The post on the left (Markdown in Substack's manner, words and characters
+ against a recommended length), the assistant on the right: Claude or Gemini
+ on your own subscription (or Grok or Kimi), acting on the selection or the
+ whole post (question, fact-check, rephrase, references, summary, critique,
+ chart), every answer insertable — or a model on this computer through
+ Ollama (hybrid, remote only, local only; the app picks a model for the
+ machine), LanguageTool grammar as you type. Posts synced over WebDAV (kDrive,
+ Nextcloud...). Copy as HTML for Google Docs or Substack; Substack draft
+ (experimental). Black on white, white on black, or softened paper and ink.
+
+Package: readers-writer
+Version: 0.29.0
+Architecture: all
+Maintainer: funkypitt <pierregallaz@gmail.com>
+Depends: python3 (>= 3.8), python3-pyqt5, python3-requests, python3-markdown, libqt5svg5, libenchant-2-2
+Recommends: zstd, python3-matplotlib, python3-keyring, python3-pyqt5.qtwebengine, python3-docx, hunspell-fr, hunspell-en-us, default-jre-headless, poppler-utils
+Filename: pool/main/r/readers-writer/readers-writer_0.29.0_all.deb
+Size: 1313782
+MD5sum: 75142538fa4eca7b1d56573d33c0dcaf
+SHA1: 2ca38ec0da309e0802b4eebd7a5678b75eaf204d
+SHA256: ecb84eff776314124c25cc2e0f99a49e9d857f8fcb7f530df763934ca24adb09
 Section: editors
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-writer
