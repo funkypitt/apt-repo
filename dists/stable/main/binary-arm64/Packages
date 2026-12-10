@@ -151,16 +151,16 @@ Description: Cut a video or a recording by highlighting its text
  The transcription needs faster-whisper (pip install faster-whisper).
 
 Package: readers-writer
-Version: 0.29.0
+Version: 0.29.1
 Architecture: all
 Maintainer: funkypitt <pierregallaz@gmail.com>
 Depends: python3 (>= 3.8), python3-pyqt5, python3-requests, python3-markdown, libqt5svg5, libenchant-2-2
 Recommends: zstd, python3-matplotlib, python3-keyring, python3-pyqt5.qtwebengine, python3-docx, hunspell-fr, hunspell-en-us, default-jre-headless, poppler-utils
-Filename: pool/main/r/readers-writer/readers-writer_0.29.0_all.deb
-Size: 1313782
-MD5sum: 75142538fa4eca7b1d56573d33c0dcaf
-SHA1: 2ca38ec0da309e0802b4eebd7a5678b75eaf204d
-SHA256: ecb84eff776314124c25cc2e0f99a49e9d857f8fcb7f530df763934ca24adb09
+Filename: pool/main/r/readers-writer/readers-writer_0.29.1_all.deb
+Size: 1313942
+MD5sum: d829f5d00c956cf5bbc7d6485c4346f1
+SHA1: a222d426f3b002f9bcd16821c6ba22f4d3158f33
+SHA256: bc350ce8a9bb3d029fa93ec6a1ada4626508c47640c67f074771be2917372cce
 Section: editors
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-writer
@@ -176,16 +176,16 @@ Description: A writing room for a post, with an assistant beside it
  (experimental). Black on white, white on black, or softened paper and ink.
 
 Package: readers-writer
-Version: 0.29.1
+Version: 0.30.0
 Architecture: all
 Maintainer: funkypitt <pierregallaz@gmail.com>
 Depends: python3 (>= 3.8), python3-pyqt5, python3-requests, python3-markdown, libqt5svg5, libenchant-2-2
 Recommends: zstd, python3-matplotlib, python3-keyring, python3-pyqt5.qtwebengine, python3-docx, hunspell-fr, hunspell-en-us, default-jre-headless, poppler-utils
-Filename: pool/main/r/readers-writer/readers-writer_0.29.1_all.deb
-Size: 1313942
-MD5sum: d829f5d00c956cf5bbc7d6485c4346f1
-SHA1: a222d426f3b002f9bcd16821c6ba22f4d3158f33
-SHA256: bc350ce8a9bb3d029fa93ec6a1ada4626508c47640c67f074771be2917372cce
+Filename: pool/main/r/readers-writer/readers-writer_0.30.0_all.deb
+Size: 1318710
+MD5sum: 3697a88507871020936f3375dcda0cad
+SHA1: fac107279ef6f76e25e49d4d0c64e5aee3a911ea
+SHA256: 64f931bbfacbd2a7952d2391c88179e1358a9fd070a579d17f9f0287236ca569
 Section: editors
 Priority: optional
 Homepage: https://github.com/funkypitt/readers-writer
