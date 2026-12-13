@@ -7,13 +7,18 @@ on:
     - cron: "17 5 * * *"
   workflow_dispatch:
   push:
-    paths: [repos.txt, build.sh, index.html, "extra/**"]
+    paths: [repos.txt, build.sh, index.html, "extra/**", ".github/workflows/update.yml"]
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 concurrency: update
 jobs:
   update:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
       - run: sudo apt-get install -y --no-install-recommends dpkg-dev apt-utils
@@ -26,12 +31,16 @@ jobs:
       - run: GPG_HOMEDIR=~/gnupg ./build.sh
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: commit
+      # The packages are published straight to GitHub Pages and not kept in git: a package
+      # can weigh more than the 100 MB git accepts for one file (readers-recorder carries its
+      # transcription engine), and every version kept in the history would add up.
+      - name: what is published
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A pool dists funkypitt.gpg funkypitt.asc .nojekyll
-          # The Release file changes every run (its date); only commit when a package did.
-          git diff --cached --quiet -- pool dists/stable/main funkypitt.gpg && echo "nothing new" && exit 0
-          git commit -m "update: $(grep ^Package: dists/stable/main/binary-amd64/Packages | wc -l) packages, $(date -u +%F)"
-          git push
+          mkdir _site
+          cp -r pool dists index.html funkypitt.gpg funkypitt.asc _site/
+          du -sh _site; grep -c ^Package: _site/dists/stable/main/binary-amd64/Packages
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
