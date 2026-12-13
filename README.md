@@ -17,7 +17,8 @@ sudo apt update && sudo apt install readers-calendar readers-tasks
   (the packages are architecture-independent, listed for both), and signs the `Release`
   file (`InRelease`, `Release.gpg`).
 - The `update` workflow runs it every day and on demand (`gh workflow run update.yml`),
-  and commits the result; GitHub Pages serves the branch as is.
+  and publishes the result straight to GitHub Pages. The packages and their indexes are not kept
+  in git: one of them is over the 100 MB git accepts for a file.
 - The signing key is the `APT_SIGNING_KEY` secret (ASCII-armored private key, no passphrase);
   the public key is `funkypitt.gpg` / `funkypitt.asc`.
 
